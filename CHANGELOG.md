@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.4 ]
+
+**⬩ bug fixes**
+
+- distloadinfo boundary magnitudes, zero-crossing quadratic coeffs, zero annotation absolute pos
+
+---
+
 ## [ v0.0.3d ]
 
 **⬩ bug fixes**
