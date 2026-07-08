@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.3 ]
+
+**⬩ bug fixes**
+
+- dedup value labels by 1dp, clean up unused code
+
+---
+
 ## [ v0.0.2a ]
 
 ---
