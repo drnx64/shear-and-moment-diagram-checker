@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.7 ]
+
+**⬩ bug fixes**
+
+- zero-crossing sign-check (handle exact-zero pts), remove all \times, separate factors in derivations
+
+---
+
 ## [ v0.0.6 ]
 
 **⬩ bug fixes**
