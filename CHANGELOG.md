@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.3d ]
+
+**⬩ bug fixes**
+
+- ts6133 unused variables
+
+---
+
 ## [ v0.0.3 ]
 
 **⬩ bug fixes**
