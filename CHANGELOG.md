@@ -2,6 +2,23 @@
 
 ---
 
+## [ v0.0.8d ]
+
+**⬩ bug fixes**
+
+- segment-based shear zero-crossing, global fmtnum formatting, fbd load arrows, lever-arm simplification
+- rewrite zero-crossing detection: binary search only within dist-load segments
+- add fmtnum() to types.ts: strips .00 for whole numbers globally
+- fix fbdcanvas: replace gray shades with actual colored load arrows
+- fix partialforce branch: use w1 (not undefined watostart)
+- simplify reaction-derivation lever arms: show (5) not (5 - 0)
+- guard zero-length dist load and centroid division by zero
+- include zero-shear points in extremum check
+- remove redundant latex parentheses around single-fraction terms
+- fix type errors: r.position -> sup.position via supportid lookup
+
+---
+
 ## [ v0.0.7 ]
 
 **⬩ bug fixes**
