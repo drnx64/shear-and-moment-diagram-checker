@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.6 ]
+
+**⬩ bug fixes**
+
+- replace segment-based zero-crossing with diagram-point interpolation (catches all cases incl. point loads)
+
+---
+
 ## [ v0.0.5 ]
 
 **⬩ bug fixes**
