@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.5 ]
+
+**⬩ bug fixes**
+
+- zero-crossing analytic vstart, symbolic fractions in derivations, dist load labels, fbd layout
+
+---
+
 ## [ v0.0.4 ]
 
 **⬩ bug fixes**
