@@ -2,6 +2,14 @@
 
 ---
 
+## [ v0.0.9 ]
+
+**⬩ whats new**
+
+- like-term combining, fraction simplification, ratio-proportion, cut diagrams, geometric equations
+
+---
+
 ## [ v0.0.8d ]
 
 **⬩ bug fixes**
